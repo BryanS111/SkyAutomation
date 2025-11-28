@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Automation | Mecatrónica y Electricidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+</head>
+<body>
+
+    <header>
+        <div class="logo">SKY AUTOMATION</div>
+        <nav>
+            <ul>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#products">Productos</a></li>
+                <li><a href="#location">Ubicación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content hidden">
+            <h1>Innovación en Movimiento</h1>
+            <p>Soluciones líderes en mecatrónica, automatización y electricidad industrial.</p>
+            <a href="#products" class="cta-button">Ver Catálogo</a>
+        </div>
+    </div>
+
+    <section id="about" class="hidden">
+        <h2>Sobre Nosotros</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    Bienvenido a <strong>Sky Automation</strong>. Somos una empresa salvadoreña dedicada a impulsar la industria moderna a través de soluciones integrales en mecatrónica y electricidad. 
+                    <br><br>
+                    Nacimos con la visión de automatizar el futuro, proveyendo componentes de alta calidad y sistemas diseñados para maximizar la eficiencia operativa. Desde sensores de precisión hasta controladores lógicos avanzados, nuestro equipo de expertos selecciona rigurosamente cada producto para garantizar durabilidad y rendimiento en los entornos más exigentes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="hidden">
+        <h2>Nuestros Productos</h2>
+        <div class="products-grid" id="products-container">
+            </div>
+    </section>
+
+    <section id="location" class="hidden">
+        <h2>Nuestra Ubicación</h2>
+        <p style="text-align: center; margin-bottom: 20px;">Visítanos en nuestra sede principal.</p>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124040.63853177696!2d-89.28938165!3d13.6929403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f63306774d68e57%3A0x6d97e2f5b5b0b2e8!2sSan%20Salvador%2C%20El%20Salvador!5e0!3m2!1ses!2s!4v1650000000000!5m2!1ses!2s" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <div id="cart-float" onclick="toggleCart()">
+        <img src="assets/imagenes/cart1.svg" alt="Carrito" class="cart-icon">
+        <span id="cart-count">0</span>
+    </div>
+
+    <div id="cart-modal">
+        <div class="cart-content">
+            <span class="close-modal" onclick="toggleCart()">×</span>
+            <h3>Tu Pedido</h3>
+            <div id="cart-items">
+                <p>Tu carrito está vacío.</p>
+            </div>
+            <hr style="margin: 15px 0;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem;">
+                <span>Total:</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <a href="#" id="whatsapp-btn" class="checkout-btn" target="_blank">
+                Completar pedido por WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Sky Automation. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
